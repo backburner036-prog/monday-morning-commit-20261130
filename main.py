@@ -7,7 +7,7 @@ broke on Monday morning to /output/entry.txt (1-200 UTF-8 characters).
 
 import os
 
-TEXT = "revert: Friday's deploy passed every test because the tests were still pointed at staging"
+TEXT = "fix: the Friday deploy renamed the production database 'test', and Monday's cleanup job believed it"
 # One sentence, no trailing newline: the gate counts every character, so the
 # file must contain exactly TEXT and nothing else.
 
